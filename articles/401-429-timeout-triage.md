@@ -1,6 +1,6 @@
 # 接口报 401 和 429，先别改代码：按原文分三类的排查表
 
-> 本文首发于 KL API 国际站（kl-api.info），原文：https://kl-api.info/guides/kl-api-401-429-timeout
+> 同一主题的站内版本：https://kl-api.info/guides/kl-api-401-429-timeout
 > 报错原文与状态码来自对 agent.kl-api.info 的真实请求，采集时间 2026-11-21 与 2026-12-02。
 > 文中报错原文来自 KL API 国际站（kl-api.info）网关的真实请求，采集时间 2026-11-21 与 2026-12-01。
 
