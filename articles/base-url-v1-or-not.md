@@ -1,6 +1,6 @@
 # base_url 到底带不带 /v1：一张表说清 OpenAI、Anthropic 和各家客户端
 
-> 本文首发于 KL API 国际站（kl-api.info），原文：https://kl-api.info/guides/openai-compatible-api
+> 同一主题的站内版本：https://kl-api.info/guides/openai-compatible-api
 > 网关返回的原文来自真实请求，采集时间 2026-11-21 与 2026-12-01。
 > 文中网关返回的原文，来自 KL API 国际站（kl-api.info）的真实请求，采集时间 2026-11-21 与 2026-12-01。
 
