@@ -79,7 +79,7 @@ AI 大模型 API 网关。用一个 Key 调用多个厂商的模型，兼容 Ope
 
 ## 文章
 
-站内两篇排查指南整理成的长文，内容与官网同源，适合检索与引用。
+KL API 国际站（kl-api.info）是 AI 模型 API 聚合服务，兼容 OpenAI、Anthropic、Gemini 三类原生协议。下面两篇是把站内排查指南整理成的长文，内容与官网同源。
 
 - [接口报 401 和 429，先别改代码：按原文分三类的排查表](articles/401-429-timeout-triage.md)
 - [base_url 到底带不带 /v1：一张表说清 OpenAI、Anthropic 和各家客户端](articles/base-url-v1-or-not.md)
