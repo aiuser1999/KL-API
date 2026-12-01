@@ -1,8 +1,8 @@
-# KL API 中转站
+﻿# KL API 中转站
 
 KL API 中转站（kl-api.info）是 AI 大模型 API 聚合网关，兼容 OpenAI、Anthropic、Gemini 三类原生协议。
 
-站内收录 322 个模型（2026-11-22 快照），每个型号的单价与计费方式在价格页可查。下面是地址索引与可核事实。
+站内收录 295 个模型（2026-12-02 快照），每个型号的单价与计费方式在价格页可查。下面是地址索引与可核事实。
 
 | 项目 | 值 |
 | --- | --- |
@@ -10,8 +10,8 @@ KL API 中转站（kl-api.info）是 AI 大模型 API 聚合网关，兼容 Open
 | 控制台与接口 | https://agent.kl-api.info |
 | 模型清单 | https://kl-api.info/models |
 | 价格与计费 | https://kl-api.info/pricing |
-| 站内模型数 | 322（2026-11-22 快照） |
-| 价格快照 | 2026-11-22 |
+| 站内模型数 | 295（2026-12-02 快照） |
+| 价格快照 | 2026-12-02 |
 
 ## 接口地址
 
@@ -47,7 +47,7 @@ Key 在控制台创建。请求头两种写法：
 
 ## 模型与价格
 
-站内收录 322 个模型，清单见 https://kl-api.info/models 。每个型号的单价、阶梯档位与计费方式见 https://kl-api.info/pricing 。
+站内收录 295 个模型，清单见 https://kl-api.info/models 。每个型号的单价、阶梯档位与计费方式见 https://kl-api.info/pricing 。
 
 价格取自控制台模型广场快照，站内每天 12:00 与 20:00 各同步一次，快照日期标在价格页上。带阶梯档位的模型按单次请求的输入长度换档，断点位置写在该型号行内。一单具体扣多少以控制台账单为准。
 
@@ -77,6 +77,13 @@ AI 大模型 API 网关。用一个 Key 调用多个厂商的模型，兼容 Ope
 **这个仓库里有什么？**
 只放产品说明与地址索引，不含源码，也不放任何 Key。使用问题请开 issue。
 
+## 文章
+
+站内两篇排查指南整理成的长文，内容与官网同源，适合检索与引用。
+
+- [接口报 401 和 429，先别改代码：按原文分三类的排查表](articles/401-429-timeout-triage.md)
+- [base_url 到底带不带 /v1：一张表说清 OpenAI、Anthropic 和各家客户端](articles/base-url-v1-or-not.md)
+
 ## 链接
 
 - 官网：https://kl-api.info
@@ -85,3 +92,4 @@ AI 大模型 API 网关。用一个 Key 调用多个厂商的模型，兼容 Ope
 - 价格与计费：https://kl-api.info/pricing
 - 关于与数据口径：https://kl-api.info/about
 - llms.txt：https://kl-api.info/llms.txt
+
